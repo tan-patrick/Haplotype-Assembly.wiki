@@ -17,14 +17,17 @@ Week 8. Create powerpoint and present.
 Week 9/10. Finish up any additions and clean up any bugs.
 
 ### Weekly Update
-1. Weekly Progress
-2. Next Week Plan
-3. Grade for Week
-4. Problems that Came up.
-5. Problems solved this week.
 
 Week 6.
 1. Progress: I read and looked over some papers to think of an algorithm.
 2. Plan: Start coding the algorithm.
-3. Grade: B
-4. 
+3. Grade: A
+4. Problems that came up: Coming up with an algorithm
+5. Problems Solved: Creating the algorithm
+
+Week 7. 
+1. Progress: Coded the haplotype assembly problem
+2. Plan: Create presentation and present.
+3. Grade: A
+4. Problems that came up: Simulating the haplotypes with distances between SNPs
+5. Problems Solved: Coded the entire algorithm 
